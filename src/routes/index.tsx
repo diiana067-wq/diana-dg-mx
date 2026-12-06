@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Monitor, Printer, Lightbulb, ShieldCheck, Sparkles, UserRound, Layers, CalendarDays, Mail, Linkedin, Instagram, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Section, SectionHeading } from "@/components/landing/Section";
+import { PortfolioGallery } from "@/components/landing/PortfolioGallery";
 import { ConsultationForm } from "@/components/landing/ConsultationForm";
 import dianaPhoto from "@/assets/diana_garcia_serrano.png.asset.json";
 
@@ -29,6 +30,7 @@ const INSTAGRAM = "https://www.instagram.com/";
 const nav = [
   ["Sobre mí", "#sobre-mi"],
   ["Servicios", "#servicios"],
+  ["Portafolio", "#portafolio"],
   ["Proceso", "#proceso"],
   ["Contacto", "#contacto"],
 ] as const;
@@ -110,7 +112,12 @@ function Index() {
         </div>
       </Section>
 
-      <Section id="proceso" tone="white">
+      <Section id="portafolio" tone="white">
+        <SectionHeading eyebrow="Portafolio" title="Proyectos recientes" intro="Una selección de trabajos de diseño digital, impreso e identidad visual." />
+        <PortfolioGallery />
+      </Section>
+
+      <Section id="proceso" tone="ivory">
         <SectionHeading eyebrow="Cómo trabajo" title="Cuatro pasos, de la idea a la entrega" />
         <ol className="mt-14 grid gap-10 md:grid-cols-4">
           {steps.map(([n, t, d]) => (
