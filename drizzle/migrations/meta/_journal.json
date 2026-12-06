@@ -8,6 +8,13 @@
       "when": 1796540288453,
       "tag": "0000_create_consultation_requests",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796544902296,
+      "tag": "0001_consultation_requests_anon_insert",
+      "breakpoints": true
     }
   ]
 }

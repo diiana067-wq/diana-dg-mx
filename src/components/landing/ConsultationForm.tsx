@@ -5,8 +5,13 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { PROJECT_TYPES, consultationSchema } from "@/lib/consultation";
+import { PROJECT_TYPES, consultationSchema, type ConsultationInput } from "@/lib/consultation";
 import { submitConsultation } from "@/lib/consultation.functions";
+import { submitConsultationDirect } from "@/lib/consultation.direct";
+
+// Replaced at build time: true only for the static GitHub Pages build, which
+// has no server to run the server function.
+declare const __PAGES_STATIC__: boolean;
 
 type Errors = Partial<Record<"name" | "email" | "projectType" | "description", string>>;
 
@@ -14,7 +19,10 @@ export function ConsultationForm() {
   const submit = useServerFn(submitConsultation);
   const [errors, setErrors] = useState<Errors>({});
   const [done, setDone] = useState(false);
-  const mutation = useMutation({ mutationFn: submit });
+  const mutation = useMutation({
+    mutationFn: async (data: ConsultationInput) =>
+      __PAGES_STATIC__ ? submitConsultationDirect(data) : submit({ data }),
+  });
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -30,7 +38,7 @@ export function ConsultationForm() {
       return;
     }
     setErrors({});
-    const res = await mutation.mutateAsync({ data: parsed.data });
+    const res = await mutation.mutateAsync(parsed.data);
     if (res.ok) setDone(true);
   }
 
