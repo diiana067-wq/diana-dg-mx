@@ -22,7 +22,7 @@ export const Route = createFileRoute("/")({
 });
 
 const EMAIL = "hola@dianadiseno.com";
-const LINKEDIN = "https://www.linkedin.com/";
+const LINKEDIN = "https://www.linkedin.com/in/dianagarciaserrano";
 const INSTAGRAM = "https://www.instagram.com/";
 
 const nav = [
