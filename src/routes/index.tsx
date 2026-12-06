@@ -28,6 +28,7 @@ export const Route = createFileRoute("/")({
 const EMAIL = "diiana067@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/dianagarciaserrano";
 const INSTAGRAM = "https://www.instagram.com/";
+const CALENDAR_URL = "https://calendar.google.com/calendar/u/0?cid=MzA4Y2NmZjQ0NmFhN2ZhODM4MDY3ZGM1ZjJhZGNlMmUwMDMxNWNhZWI4MTA5OGFhZjM2NmU2ZjI4ZDlhODQ1M0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t";
 
 const nav = [
   ["Sobre mí", "#sobre-mi"],
@@ -164,10 +165,13 @@ function Index() {
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
             <SectionHeading eyebrow="Agenda" title="Tu próxima gran idea merece un gran diseño" intro="Cuéntame sobre tu proyecto y te contactaré para agendar una primera conversación." />
-            <div className="mt-10 flex min-h-56 flex-col items-center justify-center rounded-lg border border-dashed bg-background p-8 text-center" data-calendar-embed>
+            <div className="mt-10 flex min-h-56 flex-col items-center justify-center rounded-lg border bg-background p-8 text-center" data-calendar-embed>
               <CalendarDays className="size-8 text-sand" strokeWidth={1.5} />
               <p className="mt-4 font-semibold">Agenda en línea</p>
-              <p className="mt-1 text-sm text-muted-foreground">Muy pronto podrás reservar tu horario directamente aquí.</p>
+              <p className="mt-1 text-sm text-muted-foreground">Abre Google Calendar para consultar mi calendario.</p>
+              <Button asChild className="mt-6">
+                <a href={CALENDAR_URL} target="_blank" rel="noreferrer">Abrir Google Calendar <ArrowRight /></a>
+              </Button>
             </div>
           </div>
           <div id="contacto"><ConsultationForm /></div>
