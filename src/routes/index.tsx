@@ -3,6 +3,7 @@ import { Monitor, Printer, Lightbulb, ShieldCheck, Sparkles, UserRound, Layers, 
 import { Button } from "@/components/ui/button";
 import { Section, SectionHeading } from "@/components/landing/Section";
 import { ConsultationForm } from "@/components/landing/ConsultationForm";
+import dianaPhoto from "@/assets/diana_garcia_serrano.png.asset.json";
 
 const TITLE = "Diana · Diseño gráfico y consultoría";
 const DESC = "Diseño estratégico para comunicar tus ideas con claridad y confianza. Diseño digital, impreso y consultoría con perspectiva de seguridad digital.";
@@ -83,8 +84,8 @@ function Index() {
 
       <Section id="sobre-mi" tone="white">
         <div className="grid gap-12 md:grid-cols-[1fr_1.3fr] md:items-center">
-          <div className="flex aspect-[4/5] items-end rounded-lg bg-primary p-8 text-primary-foreground">
-            <p className="font-heading text-6xl font-semibold leading-none">D<span className="text-sand">.</span></p>
+          <div className="aspect-[4/5] overflow-hidden rounded-lg bg-blush">
+            <img src={dianaPhoto.url} alt="Diana García Serrano, diseñadora gráfica" loading="lazy" decoding="async" width={800} height={1000} className="h-full w-full object-cover" />
           </div>
           <div>
             <SectionHeading eyebrow="Sobre mí" title="Hola, soy Diana" />
