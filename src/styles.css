@@ -35,6 +35,9 @@
   --color-sand: var(--sand);
   --color-ivory: var(--ivory);
   --color-navy: var(--navy);
+  --color-sage: var(--sage);
+  --color-sage-strong: var(--sage-strong);
+  --color-blush: var(--blush);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -79,31 +82,35 @@
 
 :root {
   --radius: 0.5rem;
-  --ivory: oklch(0.948 0.008 75);
-  --navy: oklch(0.27 0.04 240);
-  --sand: oklch(0.71 0.04 65);
+  --ivory: oklch(0.967 0.009 55);
+  --wine: oklch(0.44 0.11 5);
+  --sand: oklch(0.78 0.07 10);          /* rosa empolvado #DFA6AD */
+  --blush: oklch(0.94 0.025 10);        /* tinte rosa para tarjetas */
+  --sage: oklch(0.75 0.035 130);        /* verde salvia #A8B5A0 */
+  --sage-strong: oklch(0.48 0.04 130);  /* salvia legible para etiquetas */
+  --navy: var(--wine);
   --background: var(--ivory);
-  --foreground: var(--navy);
-  --card: oklch(1 0 0);
-  --card-foreground: var(--navy);
+  --foreground: oklch(0.3 0.04 10);
+  --card: var(--blush);
+  --card-foreground: oklch(0.3 0.04 10);
   --popover: oklch(1 0 0);
-  --popover-foreground: var(--navy);
-  --primary: var(--navy);
-  --primary-foreground: oklch(1 0 0);
+  --popover-foreground: oklch(0.3 0.04 10);
+  --primary: var(--wine);
+  --primary-foreground: oklch(0.985 0.005 55);
   --secondary: oklch(1 0 0);
-  --secondary-foreground: var(--navy);
-  --muted: oklch(0.92 0.01 75);
-  --muted-foreground: oklch(0.45 0.03 240);
-  --accent: var(--sand);
-  --accent-foreground: var(--navy);
-  --destructive: oklch(0.577 0.245 27.325);
+  --secondary-foreground: var(--wine);
+  --muted: oklch(0.94 0.012 55);
+  --muted-foreground: oklch(0.45 0.03 10);
+  --accent: var(--sage);
+  --accent-foreground: oklch(0.25 0.03 130);
+  --destructive: oklch(0.55 0.2 27);
   --destructive-foreground: oklch(1 0 0);
-  --border: oklch(0.86 0.02 70);
-  --input: oklch(0.86 0.02 70);
+  --border: oklch(0.88 0.03 10);
+  --input: oklch(0.86 0.03 10);
   --ring: var(--sand);
-  --chart-1: var(--sand); --chart-2: var(--navy); --chart-3: var(--sand); --chart-4: var(--navy); --chart-5: var(--sand);
-  --sidebar: var(--ivory); --sidebar-foreground: var(--navy); --sidebar-primary: var(--navy); --sidebar-primary-foreground: oklch(1 0 0);
-  --sidebar-accent: var(--muted); --sidebar-accent-foreground: var(--navy); --sidebar-border: var(--border); --sidebar-ring: var(--sand);
+  --chart-1: var(--sand); --chart-2: var(--wine); --chart-3: var(--sage); --chart-4: var(--wine); --chart-5: var(--sand);
+  --sidebar: var(--ivory); --sidebar-foreground: var(--wine); --sidebar-primary: var(--wine); --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: var(--muted); --sidebar-accent-foreground: var(--wine); --sidebar-border: var(--border); --sidebar-ring: var(--sand);
 }
 
 .dark {
@@ -156,7 +163,8 @@
 @layer base {
   html { scroll-behavior: smooth; }
   body { font-family: var(--font-sans); }
-  h1, h2, h3, h4 { font-family: var(--font-heading); letter-spacing: -0.02em; }
+  h1, h2, h3, h4 { font-family: var(--font-heading); letter-spacing: -0.02em; color: var(--primary); }
+  .bg-primary h1, .bg-primary h2, .bg-primary h3, .bg-primary p.font-heading { color: var(--primary-foreground); }
   section[id] { scroll-margin-top: 5rem; }
 }
 

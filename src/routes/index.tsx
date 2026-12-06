@@ -57,7 +57,7 @@ function Index() {
     <div className="min-h-screen bg-background text-foreground">
       <header className="sticky top-0 z-40 border-b bg-background/85 backdrop-blur">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-6">
-          <a href="#inicio" className="font-heading text-xl font-semibold tracking-tight">Diana<span className="text-sand">.</span></a>
+          <a href="#inicio" className="font-heading text-xl font-semibold tracking-tight text-primary">Diana<span className="text-sand">.</span></a>
           <nav className="hidden items-center gap-8 text-sm md:flex">
             {nav.map(([l, h]) => <a key={h} href={h} className="text-muted-foreground transition-colors hover:text-foreground">{l}</a>)}
           </nav>
@@ -67,9 +67,9 @@ function Index() {
 
       <section id="inicio" className="px-6 pb-24 pt-20 md:pb-36 md:pt-32">
         <div className="mx-auto max-w-6xl animate-fade-up">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-sand">Diseño gráfico · Consultoría</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-sage-strong">Diseño gráfico · Consultoría</p>
           <h1 className="mt-6 max-w-4xl text-4xl font-semibold leading-[1.1] md:text-6xl">
-            Diseño estratégico para comunicar tus ideas con <span className="text-sand">claridad</span> y confianza
+            Diseño estratégico para comunicar tus ideas con <span className="italic text-primary/80">claridad</span> y confianza
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
             Creo piezas digitales e impresas que conectan con tu público, con un enfoque cuidadoso, funcional y consciente de la seguridad digital.
@@ -113,8 +113,8 @@ function Index() {
         <SectionHeading eyebrow="Cómo trabajo" title="Cuatro pasos, de la idea a la entrega" />
         <ol className="mt-14 grid gap-10 md:grid-cols-4">
           {steps.map(([n, t, d]) => (
-            <li key={n} className="border-t-2 border-sand pt-6">
-              <span className="font-heading text-sm font-semibold text-sand">{n}</span>
+            <li key={n} className="border-t-2 border-sage pt-6">
+              <span className="font-heading text-sm font-semibold text-sage-strong">{n}</span>
               <h3 className="mt-2 text-lg font-semibold">{t}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{d}</p>
             </li>
@@ -125,7 +125,7 @@ function Index() {
       <Section id="diferenciador" tone="navy">
         <div className="grid gap-10 md:grid-cols-2 md:items-center">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-sand">Mi diferenciador</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-sage">Mi diferenciador</p>
             <h2 className="mt-3 text-3xl font-semibold leading-tight md:text-4xl">Diseño con una perspectiva de seguridad digital</h2>
           </div>
           <div className="space-y-4 leading-relaxed text-primary-foreground/80">
@@ -140,7 +140,7 @@ function Index() {
         <div className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {benefits.map(({ icon: Icon, title, text }) => (
             <div key={title}>
-              <div className="flex size-12 items-center justify-center rounded-full bg-card"><Icon className="size-5 text-sand" strokeWidth={1.5} /></div>
+              <div className="flex size-12 items-center justify-center rounded-full bg-blush"><Icon className="size-5 text-sand" strokeWidth={1.5} /></div>
               <h3 className="mt-5 font-semibold">{title}</h3>
               <p className="mt-2 text-sm text-muted-foreground">{text}</p>
             </div>
