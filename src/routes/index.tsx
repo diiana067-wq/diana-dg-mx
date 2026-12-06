@@ -5,6 +5,8 @@ import { Section, SectionHeading } from "@/components/landing/Section";
 import { PortfolioGallery } from "@/components/landing/PortfolioGallery";
 import { ConsultationForm } from "@/components/landing/ConsultationForm";
 import dianaPhoto from "@/assets/diana_garcia_serrano.png.asset.json";
+import logoMain from "@/assets/logo_dg.png.asset.json";
+import logoLight from "@/assets/logo_dg_light.png.asset.json";
 
 const TITLE = "Diana · Diseño gráfico y consultoría";
 const DESC = "Diseño estratégico para comunicar tus ideas con claridad y confianza. Diseño digital, impreso y consultoría con perspectiva de seguridad digital.";
@@ -58,9 +60,11 @@ const benefits = [
 function Index() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <header className="sticky top-0 z-40 border-b bg-background/85 backdrop-blur">
-        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-6">
-          <a href="#inicio" className="font-heading text-xl font-semibold tracking-tight text-primary">Diana<span className="text-sand">.</span></a>
+      <header className="sticky top-0 z-40 border-b bg-background/85 px-6 backdrop-blur">
+        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4">
+          <a href="#inicio" aria-label="Diana García Serrano, inicio" className="shrink-0">
+            <img src={logoMain.url} alt="Diana Garcia · Consultoría en diseño gráfico" width={805} height={194} className="h-11 w-auto" />
+          </a>
           <nav className="hidden items-center gap-8 text-sm md:flex">
             {nav.map(([l, h]) => <a key={h} href={h} className="text-muted-foreground transition-colors hover:text-foreground">{l}</a>)}
           </nav>
@@ -173,8 +177,8 @@ function Index() {
       <footer className="bg-primary px-6 py-14 text-primary-foreground">
         <div className="mx-auto flex max-w-6xl flex-col gap-8 md:flex-row md:items-center md:justify-between">
           <div>
-            <p className="font-heading text-xl font-semibold">Diana<span className="text-sand">.</span></p>
-            <p className="mt-2 text-sm text-primary-foreground/60">Diseño gráfico y consultoría</p>
+            <img src={logoLight.url} alt="Diana Garcia · Consultoría en diseño gráfico" width={726} height={120} className="h-12 w-auto" />
+            <p className="mt-3 text-sm text-primary-foreground/60">Diseño gráfico y consultoría</p>
           </div>
           <div className="flex flex-wrap items-center gap-6 text-sm">
             <a href={`mailto:${EMAIL}`} className="flex items-center gap-2 hover:text-sand"><Mail className="size-4" />{EMAIL}</a>
