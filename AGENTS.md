@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Consultation form submissions are inserted server-side (createServerFn + supabaseAdmin) into `consultation_requests`; the table has no anon/authenticated access. Why: visitors must never read leads.
+- Landing sections share `src/components/landing/Section.tsx` for consistent hierarchy.
