@@ -21,7 +21,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const EMAIL = "hola@dianadiseno.com";
+const EMAIL = "diiana067@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/dianagarciaserrano";
 const INSTAGRAM = "https://www.instagram.com/";
 
